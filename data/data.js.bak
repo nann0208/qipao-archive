@@ -1,5 +1,5 @@
 // 民国海派旗袍史料库 - 数据
-// 导出时间: 2026-11-12T18:19:52.006571+08:00
+// 导出时间: 2026-11-13T10:41:19.767903+08:00
 // 共 385 条记录
 
 window.INITIAL_DATA = [
@@ -20684,10 +20684,10 @@ window.INITIAL_DATA = [
     "image_form": "",
     "video_kind": "同时代影像",
     "video_release_time": "1920-1930年代",
-    "video_location": "未知",
+    "video_location": "舞厅",
     "video_date_confidence": "待考证",
-    "video_source_url": "",
-    "video_rights": "",
+    "video_source_url": "https://www.youtube.com/watch?v=VJ457-Af--A",
+    "video_rights": "youtbe",
     "video_media_file": "ef92583f25f94b359d695650e1e9e82f.mp4",
     "video_original_filename": "OLD SHANGHAI DANCE HALLS JAZZ CLUBS 1920S 1930S_1080p.mp4",
     "video_segments": [
@@ -20701,13 +20701,13 @@ window.INITIAL_DATA = [
     "topics": [
       "旗袍流行款式"
     ],
-    "source": "",
+    "source": "Youtube",
     "title": "OLD SHANGHAI DANCE HALLS JAZZ CLUBS 1920S 1930S_1080p",
-    "author": "",
+    "author": "佚名",
     "time": "1920-1930年代",
     "version_info": "",
-    "core_content": "",
-    "personal_analysis": "",
+    "core_content": "舞场中，有身穿文明新装与宽松旗袍的女子与男性共舞",
+    "personal_analysis": "这一时期，女子已经进入了公共娱乐场所",
     "ocr_original": "",
     "clean_text": "",
     "ai_summary": "",
@@ -20726,8 +20726,12 @@ window.INITIAL_DATA = [
     "annotations": [],
     "shiliao_id": "SL-2026-343",
     "created_at": "2026-10-16T06:51:15.692Z",
-    "updated_at": "2026-10-16T06:51:15.692Z",
-    "_searchKeyword": "34"
+    "updated_at": "2026-11-13T02:41:08.347Z",
+    "_searchKeyword": "34",
+    "image_source_channel": "",
+    "image_provider": "",
+    "image_source_url": "",
+    "image_rights": ""
   },
   {
     "type": "影像资料",
